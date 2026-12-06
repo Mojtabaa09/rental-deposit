@@ -38,6 +38,18 @@
       <label>Tenant address <input id="tenant" placeholder="0x..." /></label>
       <label>Lease terms <textarea id="terms" rows="3">Tenant returns the item in the same condition. Normal wear is allowed.</textarea></label>
       <label>Deposit (GEN, whole number; 0 for a demo) <input id="deposit" value="0" /></label>
+      <label>What is rented?
+        <select id="category">
+          <option value="item">Single item</option>
+          <option value="bicycle">Bicycle</option>
+          <option value="motorcycle">Motorcycle</option>
+          <option value="car">Car</option>
+          <option value="home">Home / apartment</option>
+          <option value="other">Other (custom checklist)</option>
+        </select>
+      </label>
+      <div class="muted small">Inspection checklist: every part gets its own photos, its own verdict and its own share of the deposit.</div>
+      <div id="itemsEditor"></div>
       <button id="create">Create lease</button>
     </section>
 
@@ -52,7 +64,7 @@
     </section>
 
     <section class="card">
-      <h2>Activity</h2>
+      <div class="row"><h2 class="grow" style="margin:0">Activity</h2><button id="clearLog" class="ghost">Clear</button></div>
       <pre id="log" class="out"></pre>
     </section>
   </main>

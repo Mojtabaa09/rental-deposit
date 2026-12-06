@@ -37,3 +37,18 @@ figcaption { font-size: 12px; color: #55524c; margin-top: 4px; }
 .status.AWAITING_DEPOSIT, .status.AWAITING_MOVE_IN, .status.AWAITING_MOVE_IN_CONFIRM { background: #e6eef9; color: #1d3f73; }
 .status.ACTIVE { background: #e9e4f7; color: #43307a; }
 .status.MOVE_OUT { background: #fff0cc; color: #6b4b00; }
+
+select { width: 100%; margin-top: 6px; padding: 10px 12px; border: 1px solid #d9d5cc; border-radius: 10px; font: inherit; background: #fff; }
+.itemrow { display: grid; grid-template-columns: 1.3fr 64px 2fr 40px; gap: 8px; margin-top: 8px; }
+.itemrow input { margin-top: 0; }
+.itemrow .x { padding: 8px 0; }
+.ok { color: #1f4d3a; font-size: 13px; }
+.bad { color: #8a2d14; font-size: 13px; }
+.item { border: 1px solid #eee9df; border-radius: 12px; padding: 14px; margin-top: 12px; }
+.item h3 { margin: 0 0 4px; }
+h4 { margin: 0 0 4px; font-size: 14px; }
+h3.sect { margin: 20px 0 0; }
+.hintbox { background: #fff6d6; padding: 10px 12px; border-radius: 10px; }
+.okbox { background: #dcefe3; color: #1f4d3a; padding: 8px 10px; border-radius: 8px; }
+.badbox { background: #fbe3dc; color: #8a2d14; padding: 8px 10px; border-radius: 8px; }
+@media (max-width: 560px) { .itemrow { grid-template-columns: 1fr 64px; } .itemrow .h { grid-column: 1 / -1; } }
