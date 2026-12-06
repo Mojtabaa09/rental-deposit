@@ -19,7 +19,7 @@
         <input id="contract" placeholder="0x..." />
       </label>
       <div class="row">
-        <div>
+        <div class="grow">
           <div class="muted">Your test account</div>
           <code id="address">—</code>
           <div class="muted">Balance: <span id="balance">—</span></div>
@@ -28,26 +28,27 @@
         <button id="newAccount" class="ghost">New account</button>
         <button id="importKey" class="ghost">Import key</button>
       </div>
-      <p class="muted small">A browser test account is stored in this browser only. Use a second browser profile to act as the other party.</p>
+      <p class="muted small">The test account lives in this browser only. Use a second browser profile to act as the other party, or use one account for both roles in a demo.</p>
       <button id="ping">Check connection</button>
       <pre id="pingOut" class="out"></pre>
     </section>
 
     <section class="card">
-      <h2>2. View a lease</h2>
+      <h2>2. Create a lease (landlord)</h2>
+      <label>Tenant address <input id="tenant" placeholder="0x..." /></label>
+      <label>Lease terms <textarea id="terms" rows="3">Tenant returns the item in the same condition. Normal wear is allowed.</textarea></label>
+      <label>Deposit (GEN, whole number; 0 for a demo) <input id="deposit" value="0" /></label>
+      <button id="create">Create lease</button>
+    </section>
+
+    <section class="card">
+      <h2>3. Open a lease</h2>
       <div class="row">
         <input id="viewId" placeholder="Lease id, e.g. 1" />
         <button id="view">Load</button>
       </div>
       <div id="leaseView"></div>
-    </section>
-
-    <section class="card">
-      <h2>3. Create a lease (landlord)</h2>
-      <label>Tenant address <input id="tenant" placeholder="0x..." /></label>
-      <label>Lease terms <textarea id="terms" rows="3">Tenant returns the item in the same condition. Normal wear is allowed.</textarea></label>
-      <label>Deposit (GEN, whole number; 0 for a demo) <input id="deposit" value="0" /></label>
-      <button id="create">Create lease</button>
+      <div id="actions"></div>
     </section>
 
     <section class="card">

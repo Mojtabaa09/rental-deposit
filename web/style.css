@@ -23,3 +23,17 @@ code { font-size: 13px; word-break: break-all; }
 dl { display: grid; grid-template-columns: 140px 1fr; gap: 6px 12px; font-size: 14px; margin: 12px 0 0; }
 dt { color: #77736b; }
 dd { margin: 0; word-break: break-all; }
+.grow { flex: 1; min-width: 220px; }
+h3 { margin: 0 0 6px; font-size: 15px; }
+.action { border-top: 1px solid #eee9df; padding-top: 14px; margin-top: 14px; }
+.code { font-size: 22px; font-weight: 700; letter-spacing: 4px; background: #fff6d6; padding: 2px 10px; border-radius: 8px; }
+.photos { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 14px; }
+figure { margin: 0; width: 220px; }
+figure img { width: 220px; height: 165px; object-fit: contain; background: #2b2622; border-radius: 10px; border: 1px solid #eee9df; display: block; }
+img.preview { width: 100%; max-width: 420px; max-height: 320px; object-fit: contain; background: #2b2622; border-radius: 10px; border: 1px solid #eee9df; display: block; margin: 8px 0; }
+figure a { display: block; }
+figcaption { font-size: 12px; color: #55524c; margin-top: 4px; }
+.done { background: #dcefe3; color: #1f4d3a; padding: 12px; border-radius: 10px; }
+.status.AWAITING_DEPOSIT, .status.AWAITING_MOVE_IN, .status.AWAITING_MOVE_IN_CONFIRM { background: #e6eef9; color: #1d3f73; }
+.status.ACTIVE { background: #e9e4f7; color: #43307a; }
+.status.MOVE_OUT { background: #fff0cc; color: #6b4b00; }
